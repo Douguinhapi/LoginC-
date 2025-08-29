@@ -31,8 +31,8 @@
             GpLogin = new GroupBox();
             BtLogar = new Button();
             label2 = new Label();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            TxtSenha = new TextBox();
+            TxtUsuario = new TextBox();
             LbSenha = new Label();
             LbUsuario = new Label();
             GpLogin.SuspendLayout();
@@ -43,8 +43,8 @@
             GpLogin.BackColor = SystemColors.InactiveCaption;
             GpLogin.Controls.Add(BtLogar);
             GpLogin.Controls.Add(label2);
-            GpLogin.Controls.Add(textBox2);
-            GpLogin.Controls.Add(textBox1);
+            GpLogin.Controls.Add(TxtSenha);
+            GpLogin.Controls.Add(TxtUsuario);
             GpLogin.Controls.Add(LbSenha);
             GpLogin.Controls.Add(LbUsuario);
             GpLogin.Location = new Point(68, 70);
@@ -77,19 +77,19 @@
             label2.Text = "Login";
             label2.Click += label2_Click;
             // 
-            // textBox2
+            // TxtSenha
             // 
-            textBox2.Location = new Point(187, 190);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(154, 27);
-            textBox2.TabIndex = 3;
+            TxtSenha.Location = new Point(187, 190);
+            TxtSenha.Name = "TxtSenha";
+            TxtSenha.Size = new Size(154, 27);
+            TxtSenha.TabIndex = 3;
             // 
-            // textBox1
+            // TxtUsuario
             // 
-            textBox1.Location = new Point(187, 117);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(154, 27);
-            textBox1.TabIndex = 2;
+            TxtUsuario.Location = new Point(187, 117);
+            TxtUsuario.Name = "TxtUsuario";
+            TxtUsuario.Size = new Size(154, 27);
+            TxtUsuario.TabIndex = 2;
             // 
             // LbSenha
             // 
@@ -129,8 +129,8 @@
         #endregion
 
         private GroupBox GpLogin;
-        private TextBox textBox2;
-        private TextBox textBox1;
+        private TextBox TxtSenha;
+        private TextBox TxtUsuario;
         private Label LbSenha;
         private Label LbUsuario;
         private Label label2;

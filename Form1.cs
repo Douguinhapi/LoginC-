@@ -19,13 +19,15 @@ namespace Estudo_Instramed42
 
         private void BtLogar_Click(object sender, EventArgs e)
         {
-            if ()
+            if (TxtUsuario.Text.Equals("douglas") && TxtSenha.Text.Equals("123"))
             {
-
+                var pagina1 = new Pagina1();
+                pagina1.Show();
+                this.Visible = false;
             }
             else
             {
-
+                MessageBox.Show("Senha ou usuário incorretos", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }
